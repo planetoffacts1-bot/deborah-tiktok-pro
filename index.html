@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok Pro Guide — @deborah_uzoechi</title>
+  <meta name="description" content="Join TikTok Pro with my referral link and start earning rewards." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --card: #141414;
+      --border: #2a2a2a;
+      --text: #f5f5f5;
+      --muted: #a3a3a3;
+      --gold: #f5c518;
+      --gold-dark: #d4a017;
+      --accent: #fe2c55;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px 16px 80px;
+    }
+
+    /* Header / Profile */
+    .profile {
+      text-align: center;
+      margin-bottom: 32px;
+      padding-top: 20px;
+    }
+
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fe2c55, #25f4ee);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 32px;
+      font-weight: 800;
+      color: white;
+      border: 3px solid #333;
+    }
+
+    .name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .handle {
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+    }
+
+    .handle:hover {
+      text-decoration: underline;
+    }
+
+    .bio {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 8px;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .hero h1 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 480px;
+      margin: 0 auto 28px;
+    }
+
+    /* CTA Button */
+    .cta {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--gold), var(--gold-dark));
+      color: #111;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 16px 36px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.15s;
+      box-shadow: 0 4px 20px rgba(245, 197, 24, 0.25);
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 28px rgba(245, 197, 24, 0.35);
+    }
+
+    .cta-secondary {
+      display: block;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Card */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card ol, .card ul {
+      padding-left: 20px;
+      color: #e5e5e5;
+    }
+
+    .card li {
+      margin-bottom: 10px;
+    }
+
+    .card li strong {
+      color: var(--gold);
+    }
+
+    /* Link box */
+    .link-box {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 14px 16px;
+      word-break: break-all;
+      font-size: 0.95rem;
+      color: var(--gold);
+      margin: 16px 0;
+      text-align: center;
+    }
+
+    .copy-btn {
+      display: block;
+      width: 100%;
+      margin-top: 10px;
+      background: #222;
+      border: 1px solid #444;
+      color: var(--text);
+      padding: 12px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    .copy-btn:hover {
+      background: #2a2a2a;
+    }
+
+    /* Disclaimer */
+    .disclaimer {
+      font-size: 0.85rem;
+      color: #777;
+      text-align: center;
+      margin-top: 40px;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      color: #555;
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 1.55rem;
+      }
+      .cta {
+        padding: 14px 28px;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Profile -->
+    <div class="profile">
+      <div class="avatar">D</div>
+      <div class="name">Deborah</div>
+      <a class="handle" href="https://x.com/deborah_uzoechi" target="_blank" rel="noopener">@deborah_uzoechi</a>
+      <p class="bio">Sharing TikTok Pro opportunities</p>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+      <h1>How to start with<br><span>TikTok Pro</span></h1>
+      <p>Use my official referral link to join and start earning rewards through tasks, games, and invites.</p>
+      
+      <a class="cta" href="https://pro.tiktok.com/t/ZP9mNNosfF8ht-UMi9e/" target="_blank" rel="noopener">
+        Join with my link →
+      </a>
+      <span class="cta-secondary">Opens the official TikTok Pro invite</span>
+    </div>
+
+    <!-- Referral link card -->
+    <div class="card">
+      <h2>🔗 My referral link</h2>
+      <div class="link-box" id="refLink">https://pro.tiktok.com/t/ZP9mNNosfF8ht-UMi9e/</div>
+      <button class="copy-btn" onclick="copyLink()">Copy link</button>
+    </div>
+
+    <!-- Simple steps -->
+    <div class="card">
+      <h2>✅ Simple steps</h2>
+      <ol>
+        <li>Tap the gold button above (or copy the link).</li>
+        <li>Open it on your phone and follow the prompts in the TikTok / TikTok Pro app.</li>
+        <li>Complete available tasks, daily check-ins, and invite friends.</li>
+        <li>Redeem points for rewards when you reach the required amount.</li>
+      </ol>
+    </div>
+
+    <!-- Follow on X -->
+    <div class="card" style="text-align:center;">
+      <h2>Follow me on X</h2>
+      <p style="color:var(--muted);margin-bottom:16px;">I post updates and tips about TikTok Pro.</p>
+      <a class="cta" href="https://x.com/deborah_uzoechi" target="_blank" rel="noopener" style="font-size:1rem;padding:12px 28px;">
+        @deborah_uzoechi
+      </a>
+    </div>
+
+    <p class="disclaimer">
+      This is an independent page created by @deborah_uzoechi.<br>
+      Not affiliated with TikTok / ByteDance.
+    </p>
+
+    <footer>
+      Made for <a href="https://x.com/deborah_uzoechi" target="_blank">@deborah_uzoechi</a>
+    </footer>
+  </div>
+
+  <script>
+    function copyLink() {
+      const link = document.getElementById('refLink').innerText;
+      navigator.clipboard.writeText(link).then(() => {
+        const btn = document.querySelector('.copy-btn');
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy link', 2000);
+      });
+    }
+  </script>
+</body>
+</html>
